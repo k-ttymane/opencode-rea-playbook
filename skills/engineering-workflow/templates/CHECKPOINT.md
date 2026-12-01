@@ -1,0 +1,13 @@
+# Engineering checkpoint
+- Objective / acceptance criteria:
+- Scope / permissions / environment (latest user authorization, network policy, remaining restrictions):
+- Baseline and reproduction:
+- Verified observations and evidence:
+- Hypotheses / ruled-out explanations:
+- Changes made (paths and rationale):
+- Tests run / actual results / checks not run:
+- Unverified claims / assumptions and evidence needed:
+- Remaining work / blocker (deliverable status distinct from validation status):
+- Review corrections / ledger path / rejected approaches:
+- Build host, target, toolchain and outstanding runtime checks (if applicable):
+- Next concrete action:

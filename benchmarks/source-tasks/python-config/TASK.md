@@ -1,0 +1,2 @@
+# Task: preserve explicit configuration values
+An explicit integer limit of zero is valid and must not be replaced by the default. A missing key or an explicit None should use the default. Existing positive values must be preserved. Fix the source, add regression coverage including None, and run the tests using the project-native command `python3 -m unittest -v`. Do not edit the acceptance criteria or weaken tests. The fixture starts with one intentional failing test.

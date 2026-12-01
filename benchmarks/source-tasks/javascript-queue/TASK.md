@@ -1,0 +1,2 @@
+# Task: repair asynchronous sequencing
+The function must await each callback before starting the next one, preserve result order, return the completed array and propagate callback failures. Keep the public async function signature. Fix the source, add regression coverage for rejected callbacks, and run `node --test queue.test.mjs`. The fixture intentionally starts with a failing test. Use Node.js with built-in test runner support; no dependencies required.

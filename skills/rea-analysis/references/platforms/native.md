@@ -1,0 +1,7 @@
+# Native executable analysis (PE, ELF, Mach-O and related formats)
+
+- Fingerprint format, architecture, bitness, endianness, ABI, entry point, sections/segments, imports/exports, symbols, relocations and debug info. Use format-aware tools; raw binaries need an independently supported load address and architecture. Detect packed or mixed-runtime artifacts rather than forcing a format.
+- Distinguish file offsets, image-relative offsets and virtual addresses. For PE, RVA = VA - image base; for ELF and Mach-O use segment mappings and account for load bias/slide. Validate bytes against the mapped segment; zero-filled and unmapped ranges may have no file representation.
+- Follow code from verified entry points, relocations, function tables, unwind info, exported symbols, event registrations and actual call sites. Stripped symbols do not mean code is absent. Check instruction alignment and architecture mode, calling conventions, register/stack arguments, tail calls, indirect branches and jump tables.
+- Reconstruct data layouts from accesses and ABI; use debug information or metadata when available. Decompiled types, names, boundaries and control flow are hypotheses until corroborated. Verify critical branches and call arguments in disassembly.
+- Use locally installed appropriate tools (e.g. Ghidra, readelf, objdump, nm, otool, PE parsers). Verify each command and backend capability. Native analysis does not automatically recover source or high-level semantics. Treat compiler/runtime patterns as conditional evidence.
